@@ -1,0 +1,22 @@
+.kolaysms-otp {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5em;
+	margin: 1em 0;
+}
+.kolaysms-otp .kolaysms-otp-code {
+	flex: 0 1 10em;
+	width: auto;
+}
+.kolaysms-otp-message {
+	flex-basis: 100%;
+	font-size: 0.9em;
+	color: #2e7d32;
+}
+.kolaysms-otp-message.is-error {
+	color: #b32d2e;
+}
+.kolaysms-otp.is-verified .kolaysms-otp-code {
+	border-color: #2e7d32;
+}

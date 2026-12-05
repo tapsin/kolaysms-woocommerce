@@ -1,0 +1,9 @@
+vendor/
+release/
+.phpunit.result.cache
+prompts/*.reply.md.raw
+prompts/.full-*
+*.router
+/scratch/
+/.router/
+tools/ai.py
